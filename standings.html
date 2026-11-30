@@ -14,12 +14,12 @@
 <meta name="theme-color" content="#0a0707">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>League Standings - Rankings &amp; Champions | EC Warlords</title>
-<meta name="description" content="Current Blood Bowl and Warhammer 40,000 league standings for the Eastern Cape Warlords, plus past champions and season archive.">
+<meta name="description" content="Blood Bowl and Warhammer 40,000 league standings and Blood Bowl Sevens results for the Eastern Cape Warlords, plus past champions.">
 <link rel="canonical" href="https://ecwarlords.co.za/standings">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eastern Cape Warlords">
 <meta property="og:title" content="League Standings - Rankings &amp; Champions | Eastern Cape Warlords">
-<meta property="og:description" content="Current Blood Bowl and Warhammer 40,000 league standings for the Eastern Cape Warlords, plus past champions and season archive.">
+<meta property="og:description" content="Blood Bowl and Warhammer 40,000 league standings and Blood Bowl Sevens results for the Eastern Cape Warlords, plus past champions.">
 <meta property="og:url" content="https://ecwarlords.co.za/standings">
 <meta property="og:image" content="https://ecwarlords.co.za/assets/og/banner-news.jpg">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
 <meta property="og:locale" content="en_ZA">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="League Standings - Rankings &amp; Champions | Eastern Cape Warlords">
-<meta name="twitter:description" content="Current Blood Bowl and Warhammer 40,000 league standings for the Eastern Cape Warlords, plus past champions and season archive.">
+<meta name="twitter:description" content="Blood Bowl and Warhammer 40,000 league standings and Blood Bowl Sevens results for the Eastern Cape Warlords, plus past champions.">
 <meta name="twitter:image" content="https://ecwarlords.co.za/assets/og/banner-news.jpg">
 <meta name="twitter:image:alt" content="Eastern Cape Warlords crest">
 <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
@@ -67,6 +67,15 @@
   }
   .lg-meta span{border:1px solid var(--iron);color:var(--bone-dim);font-size:.8rem;padding:5px 11px;letter-spacing:.04em;}
 
+  .lg-table.lg-wide{min-width:780px;}
+  @media (max-width:700px){
+    /* keep the team name in view while the numbers scroll sideways */
+    .lg-wide th:nth-child(2),.lg-wide td:nth-child(2){position:sticky;left:0;z-index:1;background:var(--panel);
+      width:150px;min-width:150px;max-width:150px;box-shadow:6px 0 8px -6px rgba(0,0,0,.7);}
+    .lg-wide thead th:nth-child(2){background:var(--void-2);}
+    .lg-wide tr.lg-top td:nth-child(2){background:linear-gradient(rgba(196,30,42,.06),rgba(196,30,42,.06)),var(--panel);}
+  }
+  .lg-key{color:var(--bone-dim);font-size:.88rem;line-height:1.6;margin-top:14px;max-width:760px;}
   .lg-table-wrap{overflow-x:auto;border:1px solid var(--iron);background:var(--panel);}
   .lg-table{width:100%;border-collapse:collapse;min-width:620px;}
   .lg-table th,.lg-table td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--iron);font-size:1rem;}
@@ -163,6 +172,7 @@
 
       <div class="lg-tabs reveal" role="tablist" aria-label="League">
         <button class="lg-tab active" role="tab" id="tab-bb" aria-selected="true" aria-controls="lg-bb" data-target="lg-bb"><img src="assets/league-blood-bowl.webp" alt="" width="28" height="28">Blood Bowl</button>
+        <button class="lg-tab" role="tab" id="tab-bb7" aria-selected="false" tabindex="-1" aria-controls="lg-bb7" data-target="lg-bb7"><img src="assets/league-blood-bowl.webp" alt="" width="28" height="28">Blood Bowl Sevens</button>
         <button class="lg-tab" role="tab" id="tab-40k" aria-selected="false" tabindex="-1" aria-controls="lg-40k" data-target="lg-40k"><img src="assets/league-battle-of-the-bay.webp" alt="" width="28" height="28">Warhammer 40,000</button>
       </div>
 
@@ -219,6 +229,48 @@
             </tbody>
           </table>
         </div>
+      </div>
+
+      <!-- ===== BLOOD BOWL SEVENS ===== -->
+      <div class="lg-panel" id="lg-bb7" role="tabpanel" aria-labelledby="tab-bb7">
+        <div class="lg-head">
+          <img class="lg-logo" src="assets/league-blood-bowl.webp" alt="Blood Bowl League logo" width="800" height="800">
+          <div>
+            <h3 class="lg-title">Solar Scrimmage Sevens the Second</h3>
+            <div class="lg-meta">
+              <span>Saturday, 28 November 2026</span>
+              <span>12 coaches</span>
+              <span>4 games each</span>
+              <span>BB7 (Third Season)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg-table-wrap reveal" tabindex="0" role="region" aria-label="Solar Scrimmage Sevens the Second results table">
+          <table class="lg-table lg-wide">
+            <thead>
+              <tr>
+                <th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th>
+                <th>TD+</th><th>TD−</th><th>Cas+</th><th>Cas−</th><th>Pts</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="lg-top"><td class="lg-pos">1</td><td class="lg-name">Dirty Rotten Scoundrels<span class="lg-faction">Brett · Underworld Denizens</span></td><td>4</td><td>3</td><td>0</td><td>1</td><td>7</td><td>4</td><td>3</td><td>1</td><td class="lg-pts">110</td></tr>
+              <tr class="lg-top"><td class="lg-pos">2</td><td class="lg-name">The Gua'ca Diles<span class="lg-faction">Jannie Maritz · Lizardmen</span></td><td>4</td><td>3</td><td>0</td><td>1</td><td>7</td><td>2</td><td>2</td><td>3</td><td class="lg-pts">108</td></tr>
+              <tr class="lg-top"><td class="lg-pos">3</td><td class="lg-name">Polar Pain Train<span class="lg-faction">Stevo SythE · Chaos Dwarf</span></td><td>4</td><td>3</td><td>0</td><td>1</td><td>5</td><td>2</td><td>1</td><td>1</td><td class="lg-pts">102</td></tr>
+              <tr><td class="lg-pos">4</td><td class="lg-name">The Runawayers<span class="lg-faction">Matthew Carslake · High Elf</span></td><td>4</td><td>2</td><td>1</td><td>1</td><td>6</td><td>4</td><td>2</td><td>4</td><td class="lg-pts">86</td></tr>
+              <tr><td class="lg-pos">5</td><td class="lg-name">Old Grumblers<span class="lg-faction">Daniel Petzer · Dwarf</span></td><td>4</td><td>2</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td><td>2</td><td class="lg-pts">80</td></tr>
+              <tr><td class="lg-pos">6</td><td class="lg-name">The Pillage People<span class="lg-faction">Gabriel · Norse</span></td><td>4</td><td>2</td><td>0</td><td>2</td><td>6</td><td>4</td><td>1</td><td>3</td><td class="lg-pts">74</td></tr>
+              <tr><td class="lg-pos">7</td><td class="lg-name">Curious Cryptics (Orc Division)<span class="lg-faction">Rudi Harmse · Orc</span></td><td>4</td><td>1</td><td>2</td><td>1</td><td>5</td><td>7</td><td>5</td><td>0</td><td class="lg-pts">70</td></tr>
+              <tr><td class="lg-pos">8</td><td class="lg-name">Unplanned Downtime<span class="lg-faction">matt1011 · Orc</span></td><td>4</td><td>1</td><td>2</td><td>1</td><td>2</td><td>3</td><td>4</td><td>0</td><td class="lg-pts">62</td></tr>
+              <tr><td class="lg-pos">9</td><td class="lg-name">Rule, Britannia<span class="lg-faction">Dave Lindsey · Dark Elf</span></td><td>4</td><td>1</td><td>1</td><td>2</td><td>3</td><td>3</td><td>3</td><td>5</td><td class="lg-pts">52</td></tr>
+              <tr><td class="lg-pos">10</td><td class="lg-name">Boston Bruisers<span class="lg-faction">OliBillson · Orc</span></td><td>4</td><td>1</td><td>0</td><td>3</td><td>4</td><td>7</td><td>4</td><td>3</td><td class="lg-pts">46</td></tr>
+              <tr><td class="lg-pos">11</td><td class="lg-name">Dainty Anklets<span class="lg-faction">Phillip Van Staden · Wood Elf</span></td><td>4</td><td>0</td><td>2</td><td>2</td><td>4</td><td>7</td><td>1</td><td>3</td><td class="lg-pts">30</td></tr>
+              <tr><td class="lg-pos">12</td><td class="lg-name">Da Boyz<span class="lg-faction">James "mcleanjd" · Black Orc</span></td><td>4</td><td>0</td><td>1</td><td>3</td><td>2</td><td>8</td><td>2</td><td>6</td><td class="lg-pts">18</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="lg-key">P games played · W/D/L wins, draws and losses · TD+/TD− touchdowns scored and conceded · Cas+/Cas− casualties caused and suffered</p>
       </div>
 
       <!-- ===== 40K ===== -->
