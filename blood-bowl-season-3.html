@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5RNM66M0QK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5RNM66M0QK');
+</script>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#0a0707">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solar Scrimmage Season 3 - Rules | EC Warlords</title>
+<meta name="description" content="Rules for Solar Scrimmage Season 3, the Eastern Cape Warlords' Blood Bowl league: registration, schedule, scoring, play-offs, stalling rule and more.">
+<link rel="canonical" href="https://ecwarlords.co.za/blood-bowl-season-3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eastern Cape Warlords">
+<meta property="og:title" content="Solar Scrimmage Season 3 - Rules | Eastern Cape Warlords">
+<meta property="og:description" content="Rules for Solar Scrimmage Season 3, the Eastern Cape Warlords' Blood Bowl league: registration, schedule, scoring, play-offs, stalling rule and more.">
+<meta property="og:url" content="https://ecwarlords.co.za/blood-bowl-season-3">
+<meta property="og:image" content="https://ecwarlords.co.za/assets/og/blood-bowl-season-3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eastern Cape Warlords crest">
+<meta property="og:locale" content="en_ZA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Solar Scrimmage Season 3 - Rules | Eastern Cape Warlords">
+<meta name="twitter:description" content="Rules for Solar Scrimmage Season 3, the Eastern Cape Warlords' Blood Bowl league: registration, schedule, scoring, play-offs, stalling rule and more.">
+<meta name="twitter:image" content="https://ecwarlords.co.za/assets/og/blood-bowl-season-3.jpg">
+<meta name="twitter:image:alt" content="Eastern Cape Warlords crest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="EC Warlords">
+<link rel="stylesheet" href="style.css?v=202610071940">
+<style>
+  /* ============ BLOOD BOWL SEASON 3 RULES ============ */
+  .gp-sub{scroll-margin-top:110px;}
+  .rules-intro{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;}
+  @media (max-width:860px){.rules-intro{grid-template-columns:1fr;gap:24px;}}
+  .rules-intro h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:14px;}
+  .rules-intro p{color:var(--bone-dim);font-size:1.06rem;line-height:1.68;}
+  .rules-intro p + p{margin-top:12px;}
+  .rules-intro strong{color:var(--bone);}
+  .rules-poster{width:100%;max-width:340px;height:auto;justify-self:center;border:1px solid var(--iron);border-radius:var(--r-lg);
+    box-shadow:0 18px 40px rgba(0,0,0,.55),0 0 28px rgba(196,30,42,.18);}
+  .rules-toc{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 0;padding:0;list-style:none;}
+  .rules-toc a{display:block;border:1px solid var(--iron);background:var(--surface);border-radius:999px;padding:8px 16px;
+    color:var(--bone-dim);font-weight:600;font-size:.9rem;text-decoration:none;transition:border-color .2s,box-shadow .25s,color .2s;}
+  .rules-toc a:hover{border-color:var(--brand-line);box-shadow:var(--glow);color:var(--bone);}
+  .rules-dates{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  @media (max-width:980px){.rules-dates{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.rules-dates{grid-template-columns:1fr;}}
+  .rules-date{border:1px solid var(--iron);background:var(--surface);border-radius:var(--r-lg);padding:22px 22px;}
+  .rules-date .rd-label{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson-glow);font-weight:700;}
+  .rules-date .rd-when{font-family:var(--font-display);font-size:1.15rem;color:var(--bone);margin:8px 0 6px;line-height:1.3;}
+  .rules-date p{color:var(--bone-dim);font-size:.94rem;line-height:1.5;}
+  .gp-card ul{margin:12px 0 0;padding:0 0 0 1.15em;color:var(--bone-dim);font-size:.99rem;line-height:1.6;}
+  .gp-card li + li{margin-top:7px;}
+  .gp-card ol{margin:12px 0 0;padding:0 0 0 1.3em;color:var(--bone-dim);font-size:.99rem;line-height:1.6;}
+  .gp-card ol li + li{margin-top:7px;}
+  .gp-card li strong{color:var(--bone);}
+  .gp-card ul + p,.gp-card ol + p{margin-top:12px;}
+  .gp-grid.one{grid-template-columns:1fr;}
+  .rules-table-wrap{border:1px solid var(--iron);border-radius:var(--r-lg);background:var(--surface);overflow:hidden;}
+  .rules-table{width:100%;border-collapse:collapse;}
+  .rules-table th,.rules-table td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--iron);font-size:1rem;}
+  .rules-table thead th{color:var(--crimson-glow);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;background:var(--void-2);}
+  .rules-table tbody tr:last-child td{border-bottom:none;}
+  .rules-table td{color:var(--bone-dim);}
+  .rules-table th:last-child{width:170px;white-space:nowrap;}
+  .rules-table td.rt-pts{width:170px;color:var(--crimson-glow);font-weight:700;font-family:var(--font-display);font-size:1.15rem;}
+  .rules-callout{border:1px solid var(--iron);border-left:3px solid var(--crimson-bright);background:var(--void-2);border-radius:var(--r);
+    padding:18px 22px;color:var(--bone-dim);font-size:1rem;line-height:1.6;margin-top:20px;}
+  .rules-callout strong{color:var(--bone);}
+  .rules-chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;padding:0;list-style:none;}
+  .rules-chips li{border:1px solid var(--iron);background:var(--surface);border-radius:999px;padding:8px 16px;color:var(--bone);font-weight:600;font-size:.92rem;}
+</style>
+<script type="application/ld+json" id="ld-page">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ecwarlords.co.za/"},{"@type":"ListItem","position":2,"name":"Games We Play","item":"https://ecwarlords.co.za/games"},{"@type":"ListItem","position":3,"name":"Blood Bowl","item":"https://ecwarlords.co.za/blood-bowl"},{"@type":"ListItem","position":4,"name":"Season 3 Rules","item":"https://ecwarlords.co.za/blood-bowl-season-3"}]}]}</script>
+</head>
+<body data-page="games">
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<img class="page-flank page-flank-left" src="assets/hero-left.webp" alt="" aria-hidden="true">
+<img class="page-flank page-flank-right" src="assets/hero-right.webp" alt="" aria-hidden="true">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <symbol id="ico-dice" viewBox="0 0 100 100"><rect x="14" y="14" width="72" height="72" rx="10" fill="currentColor"/><circle cx="32" cy="32" r="6" fill="#0a0707"/><circle cx="68" cy="32" r="6" fill="#0a0707"/><circle cx="50" cy="50" r="6" fill="#0a0707"/><circle cx="32" cy="68" r="6" fill="#0a0707"/><circle cx="68" cy="68" r="6" fill="#0a0707"/></symbol>
+</defs>
+</svg>
+
+<nav class="topnav" aria-label="Main">
+  <div class="wrap">
+    <a href="./" class="brand">
+      <img src="assets/logo.webp" alt="Eastern Cape Warlords crest">
+    </a>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="./" data-page="home">Home</a></li>
+      <li><a href="about" data-page="about">The Lore</a></li>
+      <li><a href="gallery" data-page="gallery">The Armoury</a></li>
+      <li><a href="members" data-page="members">The Roster</a></li>
+      <li><a href="news" data-page="news">The Dispatch</a></li>
+      <li><a href="battlefield" data-page="battlefield">The Battlefield</a></li>
+      <li><a href="games" data-page="games">Games</a></li>
+      <li class="nav-cta-item"><a href="join" data-page="join" class="nav-cta">Join Us</a></li>
+    </ul>
+    <a href="join" class="nav-join">Join Us</a>
+    <button class="burger" id="burgerBtn" aria-label="Menu" aria-controls="navlinks" aria-expanded="false"><span></span></button>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+  <div class="subhero texture-void texture-stripes" style="--hero-img:url('assets/bb-banner-match.webp');">
+    <div class="wrap">
+      <div class="eyebrow">BLOOD BOWL · SEASON 3</div>
+      <h1>Solar Scrimmage<br>Season 3.</h1>
+      <p>The rules, schedule and registration details for the club's third Blood Bowl league - once more onto the pitch.</p>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:20px;">
+    <div class="wrap">
+
+      <div class="rules-intro reveal">
+        <div>
+          <h2>Season 3 at a glance</h2>
+          <p>Solar Scrimmage Season 3 is played with the full <strong>Blood Bowl Season 3 edition (BB25)</strong> rules, with just one tweak to the stalling rule. League Commissioner <strong>Matthew Carslake</strong> runs it again.</p>
+          <p>It's a commitment of roughly one game every two weeks for four to six months, so read the rules below before you sign up.</p>
+          <ul class="gp-facts"><li><b>Edition</b> BB25</li><li><b>Commissioner</b> Matthew Carslake</li><li><b>Sign-up</b> Tourplay.net</li><li><b>Budget</b> 1,000,000 gp</li><li><b>Length</b> 4-6 months</li></ul>
+        </div>
+        <img class="rules-poster" src="assets/solar-scrimmage-3-poster.webp" alt="Solar Scrimmage 3 poster: an Orc blitzer holding a ball in a stadium, with the words Once more onto the pitch" width="760" height="1075">
+      </div>
+
+      <ul class="rules-toc reveal" aria-label="Jump to a section">
+        <li><a href="#registration">Registration</a></li>
+        <li><a href="#team">Your team</a></li>
+        <li><a href="#commitment">Commitment</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#divisions">Divisions</a></li>
+        <li><a href="#scoring">Scoring</a></li>
+        <li><a href="#playoffs">Play-offs</a></li>
+        <li><a href="#redraft">Redrafting</a></li>
+        <li><a href="#stalling">Stalling</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#incomplete">Incomplete games</a></li>
+      </ul>
+
+
+      <h2 class="gp-sub" id="dates">Key dates</h2>
+      <div class="rules-dates reveal stagger">
+        <div class="rules-date"><div class="rd-label">Rosters due</div><div class="rd-when">18:00, Sunday 17 January 2027</div><p>Finish your team as part of your Tourplay.net registration.</p></div>
+        <div class="rules-date"><div class="rd-label">Pairings drawn</div><div class="rd-when">17 January 2027</div><p>Once everyone has finalised their team.</p></div>
+        <div class="rules-date"><div class="rd-label">Gameweek 1 starts</div><div class="rd-when">Wednesday 20 January 2027</div><p>The first of the season's two-week Gameweeks.</p></div>
+        <div class="rules-date"><div class="rd-label">Gameweek length</div><div class="rd-when">2 weeks</div><p>One match per team in each Gameweek.</p></div>
+      </div>
+
+      <h2 class="gp-sub" id="registration">Registration</h2>
+      <p class="gp-lead">Sign up on Tourplay.net and join the league chat.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Tourplay.net</div>
+          <h3>Register and build your team</h3>
+          <p>You register and create your team on Tourplay.net, a web app that works in most browsers on just about any device. The league is trying it out because Death Pitch, used for the last couple of seasons, is moving to a paid model in 2027.</p>
+          <p>The registration link is shared in the Solar Scrimmage WhatsApp group, and sent by DM on request.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">WhatsApp</div>
+          <h3>Join the Solar Scrimmage group</h3>
+          <p>Most league communication goes out in the Solar Scrimmage group on the EC Warlords WhatsApp community. If you want to take part, or join in with anything else Blood Bowl related, it's strongly suggested you join.</p>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="team">Your team</h2>
+      <p class="gp-lead">A brand new start for everyone.</p>
+      <div class="gp-grid three reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Fresh start</div>
+          <h3>1,000,000 gp, no advancements</h3>
+          <p>Season 3 starts from the ground up: a 1,000,000 gp budget and no player advancements. The basic rules for Drafting a Roster in the BB25 rulebook apply.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Allowed teams</div>
+          <h3>Official Games Workshop teams</h3>
+          <p>Only official Games Workshop teams may be used, up to and including the most recently released Night Goblin team.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Deadline</div>
+          <h3>Roster by 18:00, 17 January</h3>
+          <p>Team rosters must be completed as part of your Tourplay.net registration by 18:00 on Sunday 17 January 2027. Building your team inside Tourplay.net is the easiest way to do it, and the League Commissioner is happy to help.</p>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="commitment">Commitment</h2>
+      <p class="gp-lead">Registering means playing every match you are scheduled.</p>
+      <div class="gp-grid one reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">League commitment</div>
+          <h3>What you are signing up for</h3>
+          <ul>
+            <li>The season runs for roughly <strong>4-6 months</strong>, with about one game every 2 weeks. If you can't commit to that, don't join.</li>
+            <li>Some coaches will have a rough season, with several losses or costly player deaths. Accept that this is part of the game.</li>
+            <li>Honour all of your scheduled matches and play them in good spirit - a bad season is no reason to spoil someone else's fun.</li>
+            <li>Flaking out of multiple games, or dropping out without good reason, can be grounds for exclusion from future seasons.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="schedule">Schedule</h2>
+      <p class="gp-lead">Two phases: a League Phase and a Playoff Phase.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Format</div>
+          <h3>Phases and structure</h3>
+          <p>Solar Scrimmage Season 3 runs in two phases, a League Phase and a Playoff Phase. The exact structure of each will only be locked in once the final number of participants is known.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Gameweeks</div>
+          <h3>Two weeks, one match</h3>
+          <ul>
+            <li>Each team plays one match per Gameweek, and each Gameweek lasts 2 real-life weeks.</li>
+            <li>League pairings are drawn on 17 January 2027, once everyone has finalised their team on Tourplay.net.</li>
+            <li>The first Gameweek starts on <strong>Wednesday 20 January 2027</strong>.</li>
+            <li>If every match finishes in the first week, the next Gameweek starts early. If one needs extending, that will be announced in good time. Changes go out on the WhatsApp group.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rules-callout"><strong>Stick to the schedule.</strong> Please don't rush ahead with your games. Playing ahead is sometimes unavoidable (for example if you'll be out of town for 2 weeks), but coaches who are ahead must not pressure those who are on schedule to play faster.</div>
+
+      <h2 class="gp-sub" id="divisions">Divisions and the League Phase</h2>
+      <p class="gp-lead">How teams are grouped and paired.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Divisions</div>
+          <h3>Possibly two</h3>
+          <ul>
+            <li>If an even number of coaches, 12 or more, register, the league may be split into 2 equal Divisions, pending a vote in the Solar Scrimmage WhatsApp group.</li>
+            <li>If a Division has an odd number of teams, the teams with a bye each Gameweek are scheduled to play an official friendly against each other. It counts for SPP and gp, but not for League standing.</li>
+          </ul>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">League Phase</div>
+          <h3>Everyone plays everyone</h3>
+          <ul>
+            <li>Ideally each team plays every other team in its Division once.</li>
+            <li>If there are lots of participants who aren't split into Divisions (an odd total, or the vote not passing), that may not be practical. Pairings are then set week by week using the <strong>Swiss system</strong>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="scoring">Scoring and results</h2>
+      <p class="gp-lead">League Points follow the core BB25 rules.</p>
+      <div class="rules-table-wrap reveal" role="region" aria-label="League Points">
+        <table class="rules-table">
+          <thead><tr><th>After each league game</th><th>League Points</th></tr></thead>
+          <tbody>
+            <tr><td>Winning the game</td><td class="rt-pts">3</td></tr>
+            <tr><td>Drawing the game</td><td class="rt-pts">1</td></tr>
+            <tr><td>Scoring 3 or more touchdowns in the game</td><td class="rt-pts">1</td></tr>
+            <tr><td>Conceding 0 touchdowns in the game</td><td class="rt-pts">1</td></tr>
+            <tr><td>Inflicting 3 or more casualties in the game</td><td class="rt-pts">1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="gp-lead" style="margin-top:14px;">Only casualties eligible to score SPP count towards the casualty point. Certain skills and Prayers to Nuffle results increase the ways to earn SPP for casualties.</p>
+
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Ranking</div>
+          <h3>Tiebreakers</h3>
+          <p>Teams are ranked on League Points across the season. If teams are tied, these are used in order:</p>
+          <ol>
+            <li>Touchdown differential</li>
+            <li>Total touchdowns</li>
+            <li>Inflicted casualty differential</li>
+            <li>Total inflicted casualties</li>
+          </ol>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Results</div>
+          <h3>Enter them on Tourplay.net</h3>
+          <p>Both coaches must acknowledge the start and end of the game on Tourplay.net and enter events for their team (touchdowns, casualties and so on) as they happen.</p>
+          <p>Tracking events to the correct turn is preferred - just tap the turn number at the top of the screen - but making sure every event is recorded is your responsibility.</p>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="playoffs">Play-offs</h2>
+      <p class="gp-lead">The top four in each Division go through.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Qualifying</div>
+          <h3>Who plays whom</h3>
+          <ul>
+            <li>The top 4 teams in each Division enter the Play-offs: a top 4 for a single Division league, a top 8 for two.</li>
+            <li>The highest ranked teams play the lowest ranked qualifiers: first plays fourth, and second plays third.</li>
+            <li>With 2 Divisions, teams don't face opponents from their own Division in the first round.</li>
+          </ul>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Knockout</div>
+          <h3>Single elimination</h3>
+          <ul>
+            <li>Play-offs are single elimination matches.</li>
+            <li>If a game isn't decided in the standard 16 rounds, a single extra time half is played, followed by a best of 5 roll-off.</li>
+            <li>The stricter stalling rules used for play-off extra time in previous seasons apply again. The full rules will be republished before the first Play-off round.</li>
+            <li>All Miss Next Game statuses are removed before the Grand Final, but you may still play earlier rounds with a diminished team.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="redraft">Redrafting</h2>
+      <p class="gp-lead">Moving from Season 3 into Season 4.</p>
+      <div class="gp-grid one reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Redraft</div>
+          <h3>Carry your team forward</h3>
+          <p>As per a majority vote, there will be a redraft going from Season 3 into Season 4. All of the redrafting rules in the BB25 rulebook apply. The key points:</p>
+          <ul>
+            <li>Redraft only applies to coaches using the <strong>same team</strong> in Season 4 as in Season 3. Skills, SPP and so on can't be transferred from one team to another.</li>
+            <li>Your redraft budget depends on your Season 3 league performance, capped at <strong>1,300,000 gp</strong>.</li>
+            <li>Players carried over are exactly as they were at the end of the season. There is no reworking of advancements.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="stalling">Stalling rule</h2>
+      <p class="gp-lead">The one change to the BB25 rules.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">The rule</div>
+          <h3>What counts as stalling</h3>
+          <p>Games Workshop added a stalling consequence to the BB25 core rules, but the league feels it doesn't go far enough. For Season 3 you are guilty of stalling if:</p>
+          <ul>
+            <li>at any point in your turn you could activate a player and have them score a touchdown <strong>without rolling any dice</strong>, and you haven't scored a touchdown (with that player or another) by the end of that turn; or</li>
+            <li>a player who is only prevented from scoring by the need to blitz, block and/or dodge activates and does absolutely nothing, purely to avoid stalling later in the turn.</li>
+          </ul>
+          <p>In the second case the player doesn't have to score if they needed dice rolls to do so, they just can't stand around doing nothing.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Consequences</div>
+          <h3>Two penalties</h3>
+          <ol>
+            <li><strong>The crowd takes action.</strong> If a player on the stalling team still has the ball at the end of the turn, the opponent rolls a d8. If the result is equal to or greater than the current turn number, that player is hit by thrown objects: they are knocked down, an armour roll is made against them and the ball bounces from their square.</li>
+            <li><strong>No bonus.</strong> Any team guilty of stalling forfeits its 10,000 gp bonus for not stalling.</li>
+          </ol>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="skills">Skills</h2>
+      <p class="gp-lead">Rolling advancements and showing who has them.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Random advancements</div>
+          <h3>Roll them with a witness</h3>
+          <p>You can give your players random primary skills and/or characteristic increases during the season, but they must be rolled with real dice in front of an in-person witness. That can be your opponent at the end of a match, or any other league participant between matches.</p>
+          <p>The League Commissioner will try to be available as a witness if you need one.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Identifying skilled players</div>
+          <h3>Make advancements clear</h3>
+          <ul>
+            <li>Every player with any advancement must be identified, except a player who is the only one of their position on your roster (identification is still appreciated there).</li>
+            <li>The model's details or paintjob don't count, and neither do player numbers.</li>
+            <li>Identification must show how many advancements each player has, and which are the same or different to other levelled-up players.</li>
+            <li>A player doesn't have an advancement, and can't use it in games, until they are properly identified. Your opponent is right to enforce this.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="gp-lead" style="margin-top:22px;">Acceptable ways to identify players include:</p>
+      <ul class="rules-chips reveal"><li>Skill rings</li><li>Sticking the model to a 40mm base with Prestik</li><li>Stickers or mini Post-it notes</li><li>Colour coding the rim of the base</li></ul>
+      <p class="gp-lead" style="margin-top:14px;">STL files for skill rings are easy to find, and plenty of club members will print some for little more than the cost of the resin.</p>
+
+      <h2 class="gp-sub" id="incomplete">Incomplete games</h2>
+      <p class="gp-lead">What happens when a game can't be finished.</p>
+      <div class="gp-grid three reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">Scheduling conflict</div>
+          <h3>Counts as a 1-1 draw</h3>
+          <p>If both coaches make themselves available at reasonable times during a Gameweek but those times never match up, the league can't be held up. The score is treated as a 1-1 draw (the lowest scoring result possible) with no SPP scored.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">No show</div>
+          <h3>2-0 win for the opponent</h3>
+          <p>If a coach doesn't respond to reasonable attempts to arrange the match, or doesn't show up without good reason, it counts as a No Show. Their opponent:</p>
+          <ul>
+            <li>is awarded a 2-0 win,</li>
+            <li>may give 3 SPP to each of 2 players of their choice,</li>
+            <li>picks their MVP as usual, plus a second MVP of their choice,</li>
+            <li>earns gp equal to 10 x (their dedicated fans + 5),</li>
+            <li>and clears all of their Miss Next Game statuses.</li>
+          </ul>
+          <p>The No Show coach's team earns no SPP and no gp, and all of its Miss Next Game statuses remain.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Concession</div>
+          <h3>As per the core rules</h3>
+          <p>Conceding during a game follows the BB25 Core Rulebook. Little need for this has come up in the first two seasons, and the league hopes that continues.</p>
+        </div>
+      </div>
+
+      <div class="gp-note reveal">
+        <p>Questions about Season 3, or want to get on the list? Message the club and we'll point you to the League Commissioner and the WhatsApp group.</p>
+        <div class="cta-row">
+          <a href="https://wa.me/27724749572" target="_blank" rel="noopener" class="btn btn-primary">Message us on WhatsApp</a>
+          <a href="blood-bowl" class="btn btn-ghost">About Blood Bowl</a>
+          <a href="standings" class="btn btn-ghost">League standings</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===== CLOSING CALL TO ACTION (same block on every page) ===== -->
+  <div class="home-cta">
+    <div class="wrap">
+      <div class="eyebrow">WEDNESDAYS · 7–10 PM</div>
+      <h2>Pull up a chair.</h2>
+      <p>No army? No problem. We'll lend you one, teach you the rules and get a brush in your hand.</p>
+      <div class="cta-row">
+        <a href="join" class="btn btn-primary">Join the club</a>
+        <a href="about" class="btn btn-ghost">About us</a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<div class="footer-banner"><img src="assets/footer-banner.webp" alt="" loading="lazy"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo.webp" alt="Eastern Cape Warlords crest">
+        Eastern Cape Warlords
+      </div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="about">The Lore</a>
+        <a href="gallery">The Armoury</a>
+        <a href="members">The Roster</a>
+        <a href="news">The Dispatch</a>
+        <a href="battlefield">The Battlefield</a>
+        <a href="games">Games</a>
+        <a href="join">Join Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Eastern Cape Warlords Wargaming Club. Warhammer 40,000, Warhammer Age of Sigmar, and Blood Bowl are trademarks of Games Workshop Ltd. Kings of War is a trademark of Mantic Games. Dungeons &amp; Dragons is a trademark of Wizards of the Coast. Not affiliated with or endorsed by any of the above.</span>
+      <span>Eastern Cape · Wednesdays, 7–10 PM · <a href="privacy">Privacy</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js?v=202610071940"></script>
+</body>
+</html>
