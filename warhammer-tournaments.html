@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5RNM66M0QK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5RNM66M0QK');
+</script>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#0a0707">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Warhammer 40,000 Competitions | EC Warlords</title>
+<meta name="description" content="Warhammer 40,000 competitions at the Eastern Cape Warlords: the Battle of the Bay league, Nationals 2026 and team games.">
+<link rel="canonical" href="https://ecwarlords.co.za/warhammer-tournaments">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Eastern Cape Warlords">
+<meta property="og:title" content="Warhammer 40,000 Competitions | Eastern Cape Warlords">
+<meta property="og:description" content="Warhammer 40,000 competitions at the Eastern Cape Warlords: the Battle of the Bay league, Nationals 2026 and team games.">
+<meta property="og:url" content="https://ecwarlords.co.za/warhammer-tournaments">
+<meta property="og:image" content="https://ecwarlords.co.za/assets/og/warhammer-tournaments.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eastern Cape Warlords crest">
+<meta property="og:locale" content="en_ZA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Warhammer 40,000 Competitions | Eastern Cape Warlords">
+<meta name="twitter:description" content="Warhammer 40,000 competitions at the Eastern Cape Warlords: the Battle of the Bay league, Nationals 2026 and team games.">
+<meta name="twitter:image" content="https://ecwarlords.co.za/assets/og/warhammer-tournaments.jpg">
+<meta name="twitter:image:alt" content="Eastern Cape Warlords crest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="EC Warlords">
+<link rel="stylesheet" href="style.css?v=202610071940">
+<style>
+  /* ============ BLOOD BOWL SEASON 3 RULES ============ */
+  .gp-sub{scroll-margin-top:110px;}
+  .rules-intro{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;}
+  @media (max-width:860px){.rules-intro{grid-template-columns:1fr;gap:24px;}}
+  .rules-intro h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:14px;}
+  .rules-intro p{color:var(--bone-dim);font-size:1.06rem;line-height:1.68;}
+  .rules-intro p + p{margin-top:12px;}
+  .rules-intro strong{color:var(--bone);}
+  .rules-poster{width:100%;max-width:340px;height:auto;justify-self:center;border:1px solid var(--iron);border-radius:var(--r-lg);
+    box-shadow:0 18px 40px rgba(0,0,0,.55),0 0 28px rgba(196,30,42,.18);}
+  .rules-toc{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 0;padding:0;list-style:none;}
+  .rules-toc a{display:block;border:1px solid var(--iron);background:var(--surface);border-radius:999px;padding:8px 16px;
+    color:var(--bone-dim);font-weight:600;font-size:.9rem;text-decoration:none;transition:border-color .2s,box-shadow .25s,color .2s;}
+  .rules-toc a:hover{border-color:var(--brand-line);box-shadow:var(--glow);color:var(--bone);}
+  .rules-dates{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  @media (max-width:980px){.rules-dates{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.rules-dates{grid-template-columns:1fr;}}
+  .rules-date{border:1px solid var(--iron);background:var(--surface);border-radius:var(--r-lg);padding:22px 22px;}
+  .rules-date .rd-label{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson-glow);font-weight:700;}
+  .rules-date .rd-when{font-family:var(--font-display);font-size:1.15rem;color:var(--bone);margin:8px 0 6px;line-height:1.3;}
+  .rules-date p{color:var(--bone-dim);font-size:.94rem;line-height:1.5;}
+  .gp-card ul{margin:12px 0 0;padding:0 0 0 1.15em;color:var(--bone-dim);font-size:.99rem;line-height:1.6;}
+  .gp-card li + li{margin-top:7px;}
+  .gp-card ol{margin:12px 0 0;padding:0 0 0 1.3em;color:var(--bone-dim);font-size:.99rem;line-height:1.6;}
+  .gp-card ol li + li{margin-top:7px;}
+  .gp-card li strong{color:var(--bone);}
+  .gp-card ul + p,.gp-card ol + p{margin-top:12px;}
+  .gp-grid.one{grid-template-columns:1fr;}
+  .rules-table-wrap{border:1px solid var(--iron);border-radius:var(--r-lg);background:var(--surface);overflow:hidden;}
+  .rules-table{width:100%;border-collapse:collapse;}
+  .rules-table th,.rules-table td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--iron);font-size:1rem;}
+  .rules-table thead th{color:var(--crimson-glow);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;background:var(--void-2);}
+  .rules-table tbody tr:last-child td{border-bottom:none;}
+  .rules-table td{color:var(--bone-dim);}
+  .rules-table th:last-child{width:170px;white-space:nowrap;}
+  .rules-table td.rt-pts{width:170px;color:var(--crimson-glow);font-weight:700;font-family:var(--font-display);font-size:1.15rem;}
+  .rules-callout{border:1px solid var(--iron);border-left:3px solid var(--crimson-bright);background:var(--void-2);border-radius:var(--r);
+    padding:18px 22px;color:var(--bone-dim);font-size:1rem;line-height:1.6;margin-top:20px;}
+  .rules-callout strong{color:var(--bone);}
+  .rules-chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;padding:0;list-style:none;}
+  .rules-chips li{border:1px solid var(--iron);background:var(--surface);border-radius:999px;padding:8px 16px;color:var(--bone);font-weight:600;font-size:.92rem;}
+  .tn-next{border:1px solid var(--iron);background:var(--panel);padding:30px 28px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
+  .tn-next .eyebrow{margin-bottom:8px;}
+  .tn-next h3{font-size:1.35rem;margin-bottom:8px;}
+  .tn-next p{color:var(--bone-dim);max-width:560px;font-size:1rem;line-height:1.58;}
+  .tn-next .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
+  .tn-next-main{flex:1 1 420px;min-width:0;}
+  .tn-detail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px;margin:22px 0 0;max-width:720px;}
+  .tn-detail dt{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--crimson-glow);font-weight:700;}
+  .tn-detail dd{margin:3px 0 0;color:var(--bone);font-size:1rem;line-height:1.45;}
+  @media (max-width:560px){.tn-detail{grid-template-columns:1fr;}}
+  .tn-next{border-radius:var(--r-lg);background-color:var(--surface);}
+</style>
+<script type="application/ld+json" id="ld-page">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ecwarlords.co.za/"},{"@type":"ListItem","position":2,"name":"The Battlefield","item":"https://ecwarlords.co.za/battlefield"},{"@type":"ListItem","position":3,"name":"Warhammer 40,000","item":"https://ecwarlords.co.za/warhammer-tournaments"}]}]}</script>
+</head>
+<body data-page="battlefield">
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<img class="page-flank page-flank-left" src="assets/hero-left.webp" alt="" aria-hidden="true">
+<img class="page-flank page-flank-right" src="assets/hero-right.webp" alt="" aria-hidden="true">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <symbol id="ico-dice" viewBox="0 0 100 100"><rect x="14" y="14" width="72" height="72" rx="10" fill="currentColor"/><circle cx="32" cy="32" r="6" fill="#0a0707"/><circle cx="68" cy="32" r="6" fill="#0a0707"/><circle cx="50" cy="50" r="6" fill="#0a0707"/><circle cx="32" cy="68" r="6" fill="#0a0707"/><circle cx="68" cy="68" r="6" fill="#0a0707"/></symbol>
+</defs>
+</svg>
+
+<nav class="topnav" aria-label="Main">
+  <div class="wrap">
+    <a href="./" class="brand">
+      <img src="assets/logo.webp" alt="Eastern Cape Warlords crest">
+    </a>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="./" data-page="home">Home</a></li>
+      <li><a href="about" data-page="about">The Lore</a></li>
+      <li><a href="gallery" data-page="gallery">The Armoury</a></li>
+      <li><a href="members" data-page="members">The Roster</a></li>
+      <li><a href="news" data-page="news">The Dispatch</a></li>
+      <li><a href="battlefield" data-page="battlefield">The Battlefield</a></li>
+      <li><a href="games" data-page="games">Games</a></li>
+      <li class="nav-cta-item"><a href="join" data-page="join" class="nav-cta">Join Us</a></li>
+    </ul>
+    <a href="join" class="nav-join">Join Us</a>
+    <button class="burger" id="burgerBtn" aria-label="Menu" aria-controls="navlinks" aria-expanded="false"><span></span></button>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+  <div class="subhero texture-void texture-stripes" style="--hero-img:url('assets/warhammer-warhammer-40k-armor-battle.jpg');">
+    <div class="wrap">
+      <div class="eyebrow">THE BATTLEFIELD · WARHAMMER 40,000</div>
+      <h1>Warhammer 40,000<br>competitions.</h1>
+      <p>The Battle of the Bay league, trips to Nationals and team games - results and how to join in.</p>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top:20px;">
+    <div class="wrap">
+
+      <div class="gp-intro reveal">
+        <div>
+          <h2>League, nationals and team games</h2>
+          <p>Warhammer 40,000 is the club's flagship game, and its competitive side runs from our own league to national events.</p>
+          <p>Here's how the Battle of the Bay stands, how the club did at Nationals 2026, and the team games we run.</p>
+          <ul class="gp-facts"><li><b>League</b> Battle of the Bay</li><li><b>Players</b> 14</li><li><b>Away</b> Nationals 2026</li></ul>
+        </div>
+        <img class="gp-logo" src="assets/w40k-logo.png" alt="Warhammer 40,000 logo">
+      </div>
+
+      <h2 class="gp-sub" id="league">Battle of the Bay</h2>
+      <p class="gp-lead">The club's Warhammer 40,000 league.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">League · 2026</div>
+          <h3>Where the table stands</h3>
+          <p>Fourteen players have each played five games. The current top three:</p>
+          <ol>
+            <li><strong>Daniel P</strong> (Chaos Knights) - 5 wins, 0 draws, 0 losses</li>
+            <li><strong>Matt C</strong> - 4 wins, 0 draws, 1 loss</li>
+            <li><strong>Gabriel</strong> (Dark Angels) - 3 wins, 1 draw, 1 loss</li>
+          </ol>
+          <p><a href="standings">See the full table on the Standings page</a>.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">Champion</div>
+          <h3>2026 Battle of the Bay</h3>
+          <p>Daniel P took the 2026 title with his Chaos Knights, finishing top of the table with five wins from five games.</p>
+          <p>Campaign session dates are still to be announced, and will be posted on the Standings page and our Facebook page.</p>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="nationals">Nationals 2026</h2>
+      <p class="gp-lead">Five Warlords travelled to Cape Town in September 2026.</p>
+      <div class="rules-table-wrap reveal" role="region" aria-label="Nationals 2026 Day 1 results">
+        <table class="rules-table">
+          <thead><tr><th>Player</th><th>Army</th><th>Day 1 (W-D-L)</th></tr></thead>
+          <tbody>
+            <tr><td>Matt</td><td>World Eaters</td><td class="rt-pts">2-0-1</td></tr>
+            <tr><td>Phil</td><td>Raven Guard</td><td class="rt-pts">2-0-1</td></tr>
+            <tr><td>Steven</td><td>Space Wolves</td><td class="rt-pts">1-1-1</td></tr>
+            <tr><td>Gabe</td><td>Imperial Knights</td><td class="rt-pts">1-0-2</td></tr>
+            <tr><td>Brett</td><td>Tyranids</td><td class="rt-pts">1-0-2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="gp-lead" style="margin-top:14px;">A smaller showing than usual, but the club put in a solid performance. Read the full report on <a href="news" style="color:var(--crimson-glow);font-weight:700;">the Dispatch</a>.</p>
+
+      <h2 class="gp-sub" id="teams">Team games</h2>
+      <p class="gp-lead">3v3 mixed-army games that pair new players with veterans.</p>
+      <div class="gp-grid reveal stagger">
+        <div class="gp-card">
+          <div class="gp-kicker">December 2025</div>
+          <h3>End-of-year 3v3</h3>
+          <p>Teams and armies were assigned by a random spin, handing most players something unfamiliar to even out the skill level. Each list was 600 points, so 1,800 points a side.</p>
+        </div>
+        <div class="gp-card">
+          <div class="gp-kicker">January 2026</div>
+          <h3>Captains and veterans</h3>
+          <p>Two new players captained the teams, each paired with two veterans, so everyone got through all the phases of a bigger game with help alongside them.</p>
+        </div>
+      </div>
+
+      <h2 class="gp-sub" id="how">How to take part</h2>
+      <p class="gp-lead">Everyone from first-timers to tournament veterans plays at the club.</p>
+      <div class="gp-steps reveal stagger">
+        <div class="gp-step"><h3>Come on a Wednesday</h3><p>Club night runs 7-10 PM, and 40k is on more tables than anything else.</p></div>
+        <div class="gp-step"><h3>Get a game</h3><p>Play pickup games, then join the Battle of the Bay when the next campaign starts.</p></div>
+        <div class="gp-step"><h3>Travel to an event</h3><p>Heading to a national event? Let the club know and we'll help you get practice games in.</p></div>
+      </div>
+
+      <div class="gp-note reveal">
+        <p>Want to play in the league or head to a tournament? Message the club and we'll tell you what's coming up.</p>
+        <div class="cta-row">
+          <a href="https://wa.me/27724749572" target="_blank" rel="noopener" class="btn btn-primary">Message us on WhatsApp</a>
+          <a href="standings" class="btn btn-ghost">League standings</a>
+          <a href="warhammer-40k" class="btn btn-ghost">About 40k</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===== CLOSING CALL TO ACTION (same block on every page) ===== -->
+  <div class="home-cta">
+    <div class="wrap">
+      <div class="eyebrow">WEDNESDAYS · 7–10 PM</div>
+      <h2>Pull up a chair.</h2>
+      <p>No army? No problem. We'll lend you one, teach you the rules and get a brush in your hand.</p>
+      <div class="cta-row">
+        <a href="join" class="btn btn-primary">Join the club</a>
+        <a href="about" class="btn btn-ghost">About us</a>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<div class="footer-banner"><img src="assets/footer-banner.webp" alt="" loading="lazy"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo.webp" alt="Eastern Cape Warlords crest">
+        Eastern Cape Warlords
+      </div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="about">The Lore</a>
+        <a href="gallery">The Armoury</a>
+        <a href="members">The Roster</a>
+        <a href="news">The Dispatch</a>
+        <a href="battlefield">The Battlefield</a>
+        <a href="games">Games</a>
+        <a href="join">Join Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Eastern Cape Warlords Wargaming Club. Warhammer 40,000, Warhammer Age of Sigmar, and Blood Bowl are trademarks of Games Workshop Ltd. Kings of War is a trademark of Mantic Games. Dungeons &amp; Dragons is a trademark of Wizards of the Coast. Not affiliated with or endorsed by any of the above.</span>
+      <span>Eastern Cape · Wednesdays, 7–10 PM · <a href="privacy">Privacy</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js?v=202610071940"></script>
+</body>
+</html>

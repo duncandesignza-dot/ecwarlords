@@ -13,13 +13,13 @@
 <meta charset="UTF-8">
 <meta name="theme-color" content="#0a0707">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Battlefield - Standings &amp; Tournaments | EC Warlords</title>
-<meta name="description" content="The competitive side of the Eastern Cape Warlords: league standings, tournaments and league rules for Warhammer 40k, Blood Bowl and more.">
+<title>The Battlefield - 40k &amp; Blood Bowl | EC Warlords</title>
+<meta name="description" content="The competitive side of the Eastern Cape Warlords: Warhammer 40,000 and Blood Bowl leagues, tournaments, results and rules.">
 <link rel="canonical" href="https://ecwarlords.co.za/battlefield">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Eastern Cape Warlords">
-<meta property="og:title" content="The Battlefield - Standings &amp; Tournaments | Eastern Cape Warlords">
-<meta property="og:description" content="The competitive side of the Eastern Cape Warlords: league standings, tournaments and league rules for Warhammer 40k, Blood Bowl and more.">
+<meta property="og:title" content="The Battlefield - 40k &amp; Blood Bowl | Eastern Cape Warlords">
+<meta property="og:description" content="The competitive side of the Eastern Cape Warlords: Warhammer 40,000 and Blood Bowl leagues, tournaments, results and rules.">
 <meta property="og:url" content="https://ecwarlords.co.za/battlefield">
 <meta property="og:image" content="https://ecwarlords.co.za/assets/og/battlefield.jpg">
 <meta property="og:image:width" content="1200">
@@ -27,8 +27,8 @@
 <meta property="og:image:alt" content="Eastern Cape Warlords crest">
 <meta property="og:locale" content="en_ZA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Battlefield - Standings &amp; Tournaments | Eastern Cape Warlords">
-<meta name="twitter:description" content="The competitive side of the Eastern Cape Warlords: league standings, tournaments and league rules for Warhammer 40k, Blood Bowl and more.">
+<meta name="twitter:title" content="The Battlefield - 40k &amp; Blood Bowl | Eastern Cape Warlords">
+<meta name="twitter:description" content="The competitive side of the Eastern Cape Warlords: Warhammer 40,000 and Blood Bowl leagues, tournaments, results and rules.">
 <meta name="twitter:image" content="https://ecwarlords.co.za/assets/og/battlefield.jpg">
 <meta name="twitter:image:alt" content="Eastern Cape Warlords crest">
 <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
@@ -39,8 +39,11 @@
 <link rel="stylesheet" href="style.css?v=202610071940">
 <style>
   .bf-lead{color:var(--bone-dim);max-width:640px;margin:0 0 28px;font-size:1.04rem;line-height:1.65;}
-  .hub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:24px;}
-  @media (max-width:980px){.hub-grid{grid-template-columns:1fr;}}
+  .hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-bottom:24px;}
+  @media (max-width:760px){.hub-grid{grid-template-columns:1fr;}}
+  .hub-logo{height:56px;width:auto;max-width:230px;object-fit:contain;align-self:flex-start;margin-bottom:16px;}
+  .bf-links{color:var(--bone-dim);font-size:1rem;}
+  .bf-links a{color:var(--crimson-glow);font-weight:700;}
   .hub-card{text-decoration:none;}
   .hub-card h3{color:var(--bone);}
 </style>
@@ -54,11 +57,6 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
-  <symbol id="ico-trophy" viewBox="0 0 100 100">
-    <path fill="currentColor" d="M30 12h40v6h10a4 4 0 014 4c0 14-10 24-20 26-3 8-10 14-19 15v9h14v6H31v-6h14v-9c-9-1-16-7-19-15C16 46 6 36 6 22a4 4 0 014-4h10zM20 24h-6c0 6 4 12 9 15-2-5-3-10-3-15zm60 0h-6c0 5-1 10-3 15 5-3 9-9 9-15z"/>
-  </symbol>
-  <symbol id="ico-sword" viewBox="0 0 100 100"><path fill="currentColor" d="M60 10l8 8-6 6 20 20-8 8-20-20-6 6-8-8zM40 46l14 14-30 30c-3 3-8 3-11 0-3-3-3-8 0-11z"/></symbol>
-  <symbol id="ico-book" viewBox="0 0 100 100"><path fill="currentColor" fill-rule="evenodd" d="M22 10h54a8 8 0 018 8v64H32a10 10 0 00-10 10V10zm12 14v8h38v-8H34zm0 18v6h28v-6H34z"/></symbol>
 </defs>
 </svg>
 
@@ -88,38 +86,32 @@
     <div class="wrap">
       <div class="eyebrow">THE BATTLEFIELD</div>
       <h1>Where the<br>battles are won.</h1>
-      <p>Everything competitive in one place - how the leagues stand, the tournaments you can enter and the league rules.</p>
+      <p>Everything competitive in one place - pick your game to see its leagues, tournaments and results.</p>
     </div>
   </div>
 
   <div class="section" style="padding-top:20px;">
     <div class="wrap">
-      <h2 class="sr-only">Standings, tournaments and league rules</h2>
-      <p class="bf-lead">Pick where you want to go. League tables, tournament sign-ups and league rules all live here, so you always know where things stand.</p>
+      <h2 class="sr-only">Competitions by game</h2>
+      <p class="bf-lead">Pick where you want to go. Choose a game to see its leagues, tournaments, results and how to take part.</p>
 
       <div class="hub-grid reveal">
-        <a class="tool-card hub-card" href="standings">
-          <span class="badge live">RESULTS</span>
-          <svg aria-hidden="true" focusable="false"><use href="#ico-trophy"/></svg>
-          <h3>League Standings</h3>
-          <p>Current Blood Bowl table and 40k league positions, plus the archive of past seasons and champions - all in one place instead of buried in old posts.</p>
-          <span class="t-cta">View the tables</span>
+        <a class="tool-card hub-card" href="warhammer-tournaments">
+          <span class="badge live">40K</span>
+          <img class="hub-logo" src="assets/w40k-logo.png" alt="" loading="lazy">
+          <h3>Warhammer 40,000</h3>
+          <p>The Battle of the Bay league, Nationals trips and 3v3 team games - standings, results and how to join in.</p>
+          <span class="t-cta">See 40k competitions</span>
         </a>
-        <a class="tool-card hub-card" href="tournaments">
-          <span class="badge live">COMPETE</span>
-          <svg aria-hidden="true" focusable="false"><use href="#ico-sword"/></svg>
-          <h3>Tournaments</h3>
-          <p>Club-run events and trips further afield - formats, points limits, rules packs, entry fees, how to sign up and recent results.</p>
-          <span class="t-cta">Enter an event</span>
-        </a>
-        <a class="tool-card hub-card" href="blood-bowl-season-3">
-          <span class="badge live">SEASON 3</span>
-          <svg aria-hidden="true" focusable="false"><use href="#ico-book"/></svg>
-          <h3>Blood Bowl Season 3</h3>
-          <p>The Solar Scrimmage Season 3 rules - registration, schedule, scoring, play-offs, the stalling rule and more. The first Gameweek starts on 20 January 2027.</p>
-          <span class="t-cta">Read the rules</span>
+        <a class="tool-card hub-card" href="blood-bowl-tournaments">
+          <span class="badge live">BLOOD BOWL</span>
+          <img class="hub-logo" src="assets/bloodbowl-logo.png" alt="" loading="lazy">
+          <h3>Blood Bowl</h3>
+          <p>Solar Scrimmage Season 3 starts in January, plus sevens tournaments and past results - and how to get on the pitch.</p>
+          <span class="t-cta">See Blood Bowl competitions</span>
         </a>
       </div>
+      <p class="bf-links">Looking for the tables? <a href="standings">League standings</a> · <a href="blood-bowl-season-3">Season 3 rules</a></p>
 
     </div>
   </div>
