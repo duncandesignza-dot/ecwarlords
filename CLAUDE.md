@@ -18,9 +18,9 @@ Gqeberha (Port Elizabeth), South Africa: https://ecwarlords.co.za
 - Hosted on **GitHub Pages** from the `main` branch (`CNAME` =
   ecwarlords.co.za), with **Cloudflare** (free plan) in front for caching.
 - Main pages plus `404.html`: home (`index.html`), about (menu name "The
-  Lore"), gallery ("The Armoury"), members ("The Roster"), news ("The
-  Dispatch"), `battlefield` ("The Battlefield", hub for events, standings and tournaments, which
-  all highlight "The Battlefield" in the menu), games, join, and one page per game
+  Lore"), gallery ("The Armoury"), members ("The Roster"), news (hidden for now: not in the menu, footer or homepage), `battlefield` ("The Battlefield", a hub with one card per game, leading to
+  `warhammer-tournaments` and `blood-bowl-tournaments`; those, `standings`, `tournaments` and
+  `events` all highlight "The Battlefield" in the menu; `events` is hidden for now), games, join, and one page per game
   (`warhammer-40k`, `age-of-sigmar`, `kings-of-war`, `dungeons-and-dragons`,
   `star-wars-legion`, `trench-crusade`, `blood-bowl` (plus `blood-bowl-season-3`, the Season 3 league rules), `starcraft`), plus
   `privacy`. Game pages are built from the `.gp-*` styles at the end of
@@ -92,7 +92,7 @@ non-technical language.
   as a separate red button** (`.nav-join`). The phone menu keeps its own Join
   Us inside `.navlinks`.
 - Footer background is near-black `#080505`, like the header.
-- The Battlefield page's Events, Standings and Tournaments cards reuse the
+- The Battlefield page's game cards reuse the
   old `.tool-card` styles (`.tool-card.hub-card`), so keep that CSS. `style.css` still has
   some unused styles from the removed tool pages (`.ab-*`, `.dl-*`, `.tt-*`,
   `.fcard`, dice and tracker styles); they're harmless and can be pruned.
@@ -113,12 +113,11 @@ Then add the page to `sitemap.xml` and link it from the nav or a hub page.
 
 ## Common content tasks
 
-- **New Dispatch post:** add a `.news-item` at the top of `#newsFeed` in
+- **New Dispatch post** (the Dispatch is hidden for now, so only if it comes back): add a `.news-item` at the top of `#newsFeed` in
   `news.html`, newest first. Five items stay visible and the rest get
   `is-extra`, which puts them behind "Show all". For text-heavy graphics use
-  `<div class="news-media contain">` so they aren't cropped. The homepage
-  pulls the three newest posts from news.html by itself, but also update the
-  built-in fallback cards in `#homeDispatch` in `index.html`.
+  `<div class="news-media contain">` so they aren't cropped. (The homepage Dispatch section was removed; `script.js` still
+  handles a `#homeDispatch` block if one is added back.)
 - **Armoury pieces:** the `ARMY_DATA` array in `script.js`.
   `HOME_ARMORY_PICKS` chooses which ones appear on the homepage.
 - **League logos and standings:** `standings.html` (`.lg-head` per tab).

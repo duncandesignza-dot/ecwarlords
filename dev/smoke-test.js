@@ -12,7 +12,7 @@ catch (e) { playwright = require('/opt/node22/lib/node_modules/playwright'); }
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8765/';
 const PAGES = ['', 'about', 'gallery', 'members', 'news', 'games', 'join',
-  'events', 'standings', 'battlefield', 'tournaments', 'privacy', 'blood-bowl', 'blood-bowl-season-3', 'warhammer-40k', 'age-of-sigmar', 'kings-of-war', 'dungeons-and-dragons', 'star-wars-legion', 'trench-crusade', 'starcraft', 'no-such-page'];
+  'events', 'standings', 'battlefield', 'warhammer-tournaments', 'blood-bowl-tournaments', 'tournaments', 'privacy', 'blood-bowl', 'blood-bowl-season-3', 'warhammer-40k', 'age-of-sigmar', 'kings-of-war', 'dungeons-and-dragons', 'star-wars-legion', 'trench-crusade', 'starcraft', 'no-such-page'];
 
 (async () => {
   const browser = await playwright.chromium.launch();
